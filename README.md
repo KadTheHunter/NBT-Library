@@ -49,45 +49,56 @@
 
 The library is organized into 9 categories, each accessible as a separate hotbar page:
 
-### -1. Utility / Abuse
+### -1. Librarian's Pick
+Copies of the best entries in the Library, alongside the Librarian's Basics item line.
+- **Picks:** Utility/Abuse, Lore/Misc., Misc. Functional/Fun
+- **Basics:** Combat, Abuse, Fun
+
+### -2. Utility / Abuse
 Kits and items for convenience or exploitation.
 - **Utility:** Building, Functional, Fun
 - **Abuse:** All-In-One, Specific, Spawn Eggs, Spawners, Command Blocks
 
-### -2. PvP
+### -3. PvP
 Combat-focused kits and items.
 - **Kits:** OP/NBT, Meme/Theme, Related
 - **Items:** Melee Weapons, Ranged Weapons, Armor
 
-### -3. Potions
+### -4. Potions
 All potion types with custom effects.
 - Offensive, Neutral, Defensive, Suicidal
 
-### -4. Fireworks / Spawn Eggs
+### -5. Fireworks / Spawn Eggs
 Custom explosions and unique mobs.
 - **Fireworks:** Single, Launcher, Bundle/Box
 - **Spawn Eggs:** Area Effect, Troll, Misc., Build, Bundle/Box
 
-### -5. Misc. Functional
+### -6. Misc. Functional
 Functional items that don't fit elsewhere.
 - **Kits:** Command Blocks, True Misc., Fun
 - **Items:** Command Block, Display Entities, True Misc.
 
-### -6. Lore / Non-Functional
+### -7. Lore / Non-Functional
 Items focused on lore or aesthetics.
 - **Lore:** S, A, B, C tiers
 - **Non-Func.:** Kits, Items
 
-### -7. Books
+### -8. Books
 Player-written books.
 - Fiction, Misc. The Heptameron, Utility
 
-### -8. SongPlayer
+### -9. SongPlayer
 Items for the [SongPlayer mod](https://modrinth.com/mod/songplayer).
 - Kits/Playlists, Single Song Items
 
-### -9. Txsla / MarioKartWii
+### -10. PiggoPotamus
+Items by PiggoPotamus.
+
+### -11. Txsla / MarioKartWii
 Items by Txsla and MarioKartWii.
+
+### -12. Pending Removal
+Items pending removal from the Library.
 
 > Categories and subdivisions are subject to change at the curator's discretion.
 
