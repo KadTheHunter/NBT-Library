@@ -1,3 +1,12 @@
+<h2 align="center">
+⚠️ PROJECT ABANDONED & ARCHIVED ⚠️
+</h2>
+<p align="center">
+   The NBT Library will no longer be maintained, due to Mojang's asinine development decisions.
+   <br>All releases will remain available for download. <strong>No forks, revivals, or derivative works are permitted.</strong>
+</p>
+<hr>
+
 <p align="center">
   <img src="docs/assets/Logo.png" alt="NBT Library Logo" width="100" height="100">
 </p>
