@@ -1,24 +1,22 @@
-This is free and unencumbered software released into the public domain.
+NBT LIBRARY - TERMS OF USE
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright © 2026 Kaddicus. All Rights Reserved.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+The NBT Library, including its organizational structure, directory naming conventions, website code, and curation (the "Compilation"), is proprietary and protected by copyright law. The individual `.nbt` files contained within are subject to this agreement and the Minecraft End User License Agreement (EULA).
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+1. GRANT OF LICENSE
+Subject to the restrictions below, you are granted a limited, non-exclusive, revocable license to download, use, and display the provided `.nbt` files solely within Minecraft: Java Edition.
+You are explicitly permitted to monetize user-generated content (UGC), including live streams, YouTube videos, and server gameplay, that features the files.
 
-For more information, please refer to <https://unlicense.org>
+2. RESTRICTIONS
+You may NOT:
+a) SELL OR REDISTRIBUTE: Sell, lease, or commercially distribute the Compilation or the individual `.nbt` files. You may not place the files behind a paywall or bundle them into paid modpacks.
+b) MIRROR OR REHOST: Host, mirror, or redistribute the Compilation on third-party websites, forums, or distribution platforms.
+c) REPLICATE THE COMPILATION: Duplicate the entire organizational structure, directory naming conventions, or the complete curation of this repository to create an identical or substantially similar database.
+
+3. TRADEMARKS & BRANDING (NO ENDORSEMENT)
+The name "NBT Library" and its associated logos are strictly reserved.
+You may not use the "NBT Library" name, logos, or branding for any forks, derivative projects, mirrors, or external distributions. You may not use the name in a way that implies endorsement, affiliation, or a continuation of this specific project. Any project attempting to "revive" or "take over" this Compilation under the "NBT Library" name will be subject to trademark and copyright takedown requests.
+
+4. DISCLAIMER OF WARRANTY
+THE COMPILATION AND ALL ASSOCIATED FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR EXPRESSLY DISCLAIMS ANY WARRANTIES REGARDING COMPATIBILITY WITH FUTURE MINECRAFT UPDATES, DATA CORRUPTION, OR SERVER STABILITY. USE AT YOUR OWN RISK.
