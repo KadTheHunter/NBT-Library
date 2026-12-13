@@ -160,7 +160,7 @@ The NBT Library is the successor to [The Shulker Archives](https://kadthehunter.
 
 ## 📄 License
 
-Released into the public domain via the [Unlicense](LICENSE).
+THe NBT Library is provided under a [Custom Restrictive License](LICENSE).
 
 ---
 
